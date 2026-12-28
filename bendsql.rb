@@ -1,8 +1,8 @@
 class Bendsql < Formula
   desc "Databend Native Command-Line Tool"
   homepage "https://databend.com"
-  url "https://github.com/databendlabs/bendsql/archive/refs/tags/v0.34.2.tar.gz"
-  sha256 "f2128ed1cc8049baf2b54abdcdc8cc507240e17555bf1597e986be172d3d04d9"
+  url "https://github.com/databendlabs/bendsql/archive/refs/tags/v0.35.0.tar.gz"
+  sha256 "7f175a82f133267f487b57ed564a609d76bf2fcbc07114290bf65131fdef3b0a"
   license "Apache-2.0"
 
   bottle do
@@ -24,6 +24,6 @@ class Bendsql < Formula
 
   test do
     output = shell_output("#{bin}/bendsql -V")
-    assert_match "bendsql 0.34.2-homebrew\n", output
+    assert_match "bendsql 0.35.0-homebrew\n", output
   end
 end
